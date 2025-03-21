@@ -1,0 +1,25 @@
+Welcome to the AudioPlayer wiki!
+
+# How to prepare a release
+
+## Update the version in source code
+
+1. Update `AssemblyFileVersion` attribute in [src/Common/Common.Assembly.Info.cs](https://github.com/huguesv/AudioPlayer/blob/main/src/Common/Common.AssemblyInfo.cs).
+
+1. Update `CFBundleVersion` and `CFBundleShortVersionString` in [src/Woohoo.Audio.Player/MacOS/Info.plist](https://github.com/huguesv/AudioPlayer/blob/main/src/Woohoo.Audio.Player/MacOS/Info.plist).
+
+## Create the release
+
+1. Click [here](https://github.com/huguesv/AudioPlayer/releases/new) to create a new release.
+
+1. Click **Choose tag** dropdown, and enter the version in format `vx.y`, ex: `v0.1`.
+
+1. Enter the release title, ex: `v0.1`.
+
+1. Enter a description.
+
+1. Check **Set as a pre-release** as appropriate.
+
+1. Click **Publish release**.
+
+By creating the release, this will trigger the [Publish](https://github.com/huguesv/AudioPlayer/actions/workflows/upload-release-assets.yml) GitHub action. This builds the binaries for all supported platforms. When it completes, it adds the binaries to the assets of the release.
