@@ -22,4 +22,4 @@ Welcome to the AudioPlayer wiki!
 
 1. Click **Publish release**.
 
-By creating the release, this will trigger the [Publish](https://github.com/huguesv/AudioPlayer/actions/workflows/upload-release-assets.yml) GitHub action. This builds the binaries for all supported platforms. When it completes, it adds the binaries to the assets of the release.
+Publishing the release will trigger the [Publish](https://github.com/huguesv/AudioPlayer/actions/workflows/upload-release-assets.yml) GitHub action. This builds the binaries for all supported platforms. When all the binaries are done building, it adds them to the assets of the release.
