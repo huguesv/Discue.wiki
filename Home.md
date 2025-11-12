@@ -4,7 +4,7 @@ Welcome to the AudioPlayer wiki!
 
 ## Update the version in source code
 
-1. Update `AssemblyFileVersion` attribute in [src/Common/Common.Assembly.Info.cs](https://github.com/huguesv/AudioPlayer/blob/main/src/Common/Common.AssemblyInfo.cs).
+1. Update `FileVersion` and `Version` properties in [src/Directory.Build.props](https://github.com/huguesv/AudioPlayer/blob/main/src/Directory.Build.props).
 
 1. Update `CFBundleVersion` and `CFBundleShortVersionString` in [src/Woohoo.Audio.Player/MacOS/Info.plist](https://github.com/huguesv/AudioPlayer/blob/main/src/Woohoo.Audio.Player/MacOS/Info.plist).
 
