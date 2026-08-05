@@ -6,8 +6,6 @@ Welcome to the AudioPlayer wiki!
 
 1. Update `FileVersion` and `Version` properties in [src/Directory.Build.props](https://github.com/huguesv/AudioPlayer/blob/main/src/Directory.Build.props).
 
-1. Update `CFBundleVersion` and `CFBundleShortVersionString` in [src/Woohoo.Audio.Player/MacOS/Info.plist](https://github.com/huguesv/AudioPlayer/blob/main/src/Woohoo.Audio.Player/MacOS/Info.plist).
-
 ## Create the release
 
 1. Click [here](https://github.com/huguesv/AudioPlayer/releases/new) to create a new release.
