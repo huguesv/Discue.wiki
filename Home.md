@@ -4,11 +4,11 @@ Welcome to the AudioPlayer wiki!
 
 ## Update the version in source code
 
-1. Update `FileVersion` and `Version` properties in [src/Directory.Build.props](https://github.com/huguesv/AudioPlayer/blob/main/src/Directory.Build.props).
+1. Update `ApplicationVersion`, `FileVersion` and `Version` properties in [src/Directory.Build.props](https://github.com/huguesv/Discue/blob/main/src/Directory.Build.props).
 
 ## Create the release
 
-1. Click [here](https://github.com/huguesv/AudioPlayer/releases/new) to create a new release.
+1. Click [here](https://github.com/huguesv/Discue/releases/new) to create a new release.
 
 1. Click **Choose tag** dropdown, and enter the version in format `vx.y`, ex: `v0.1`.
 
@@ -20,4 +20,4 @@ Welcome to the AudioPlayer wiki!
 
 1. Click **Publish release**.
 
-Publishing the release will trigger the [Publish](https://github.com/huguesv/AudioPlayer/actions/workflows/upload-release-assets.yml) GitHub action. This builds the binaries for all supported platforms. When all the binaries are done building, it adds them to the assets of the release.
+Publishing the release will trigger the [Publish](https://github.com/huguesv/Discue/actions/workflows/upload-release-assets.yml) GitHub action. This builds the binaries for all supported platforms. When all the binaries are done building, it adds them to the assets of the release.
